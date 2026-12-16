@@ -1,3 +1,6 @@
+import '@fontsource/bricolage-grotesque/500.css';
+import '@fontsource/bricolage-grotesque/700.css';
+import '@fontsource/bricolage-grotesque/800.css';
 import '@fontsource/instrument-serif/400.css';
 import '@fontsource/instrument-serif/400-italic.css';
 import '@fontsource/inter/400.css';
@@ -23,6 +26,7 @@ export const C = {
 
 export const F = {
   serif: '"Instrument Serif", Georgia, serif',
+  display: '"Bricolage Grotesque", Inter, sans-serif',
   sans: 'Inter, system-ui, sans-serif',
   mono: '"JetBrains Mono", ui-monospace, monospace',
 };
@@ -31,6 +35,9 @@ export const F = {
 if (typeof document !== 'undefined') {
   const handle = delayRender('Chargement des polices');
   Promise.all([
+    document.fonts.load('800 100px "Bricolage Grotesque"'),
+    document.fonts.load('700 100px "Bricolage Grotesque"'),
+    document.fonts.load('500 100px "Bricolage Grotesque"'),
     document.fonts.load('400 100px "Instrument Serif"'),
     document.fonts.load('italic 400 100px "Instrument Serif"'),
     document.fonts.load('400 40px Inter'),

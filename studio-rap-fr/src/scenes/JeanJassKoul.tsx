@@ -84,7 +84,6 @@ const Card: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> =
       border: `1.5px solid ${J.line}`,
       borderRadius: 34,
       boxShadow: '0 40px 90px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.08)',
-      backdropFilter: 'blur(20px)',
       ...style,
     }}
   >
@@ -402,8 +401,8 @@ const SceneCredits: React.FC<{base: number}> = ({base}) => {
           <div
             style={{
               position: 'absolute',
-              right: 34,
-              bottom: 64,
+              right: 30,
+              top: 36,
               border: `6px solid ${J.coral}`,
               color: J.coral,
               borderRadius: 18,

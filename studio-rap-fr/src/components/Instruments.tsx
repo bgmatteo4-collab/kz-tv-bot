@@ -13,7 +13,7 @@ export const J = {
   coral: '#ff6b57',
   mint: '#5be3b5',
   line: 'rgba(244,242,236,0.14)',
-  card: 'rgba(18,27,56,0.82)',
+  card: 'rgba(17,26,54,0.94)',
 };
 const PAD_COLORS = [J.blue, J.gold, J.coral, J.mint];
 
